@@ -1,14 +1,7 @@
 # Welcome to the jewelrystore wiki!
 
-## **.rb usage**
-**`ruby jewelrystore.rb`**
-
-## **Gem Usage:**
-**`require 'jewelrystore'`**
-
-**`Jewelrystore.run`**
-
-## **Bin**
+## Usage:
+### **Bin**
 **`$ jewelrystore`**
 
 ## **Pages:**
